@@ -1,5 +1,4 @@
 🧠 Breast Cancer Detection using SVM
-📌 Overview
 
 This project focuses on predicting whether a breast tumor is benign or malignant using a Support Vector Machine (SVM) machine learning algorithm. The model is trained on a real-world dataset and aims to assist in early detection, which is critical for effective treatment.
 
